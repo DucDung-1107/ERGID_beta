@@ -1,0 +1,12 @@
+Task,start_day,end_day,progress,owner
+"Chuẩn bị nhân sự, họp khởi động, phân công trách nhiệm",01/05,05/05,unknown,unknown
+"Khảo sát nghiệp vụ, phỏng vấn phòng ban liên quan",06/05,20/05,unknown,unknown
+"Phân tích yêu cầu, viết BRD, URD",21/05,31/05,unknown,unknown
+"Thiết kế kiến trúc, cơ sở dữ liệu, giao diện",01/06,15/06,unknown,unknown
+"Sprint 1 – Phát triển module cốt lõi, unit test",16/06,15/07,unknown,unknown
+"Sprint 2 – Phát triển module mở rộng, unit test",16/07,15/08,unknown,unknown
+"Sprint 3 – Hoàn thiện, tích hợp hệ thống",16/08,15/09,unknown,unknown
+SIT – Kiểm thử tích hợp hệ thống,16/09,30/09,unknown,unknown
+UAT – Kiểm thử chấp nhận người dùng,01/10,15/10,unknown,unknown
+"Cài đặt production, đào tạo người dùng, chuyển giao",16/10,31/10,unknown,unknown
+"Hỗ trợ vận hành, giám sát hệ thống, bảo hành",01/11,31/12,unknown,unknown
